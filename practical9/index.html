@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Practical 9: Student Portal UI/UX | CHITKARA UNIVERSITY</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <nav class="navbar">
+    <div class="nav-inner">
+      <div class="brand">
+        <span class="brand-badge">CU</span>
+        <span>CHITKARA UNIVERSITY &bull; Student Portal</span>
+      </div>
+      <ul class="nav-menu">
+        <li><a href="#summary" class="active">Dashboard</a></li>
+        <li><a href="#query-section">Mentor Query</a></li>
+        <li><a href="#ux-checklist">UI/UX Principles</a></li>
+      </ul>
+    </div>
+  </nav>
+
+  <main class="container">
+    <div id="statusBanner" class="status-banner" role="status">
+      <div>
+        <strong>Portal Status:</strong> Academic term active &mdash; IWT (<code>26CSE0106</code>) practical submissions are open for <strong>CSE CORE</strong>.
+      </div>
+      <button id="dismissBanner" class="banner-close" type="button" aria-label="Dismiss banner">&times;</button>
+    </div>
+
+    <div class="portal-grid">
+      <section id="summary" class="card summary-card">
+        <span class="dept-chip">Department of CSE CORE</span>
+        <h1>Academic Summary</h1>
+        <dl class="meta-list">
+          <div>
+            <dt>University</dt>
+            <dd>CHITKARA UNIVERSITY</dd>
+          </div>
+          <div>
+            <dt>Program</dt>
+            <dd>B.E. CSE CORE</dd>
+          </div>
+          <div>
+            <dt>Active Course</dt>
+            <dd>IWT (Course Code: 26CSE0106)</dd>
+          </div>
+          <div>
+            <dt>Student Record</dt>
+            <dd>Lakshya Sharma (2610990021)</dd>
+          </div>
+        </dl>
+
+        <div id="ux-checklist" class="ux-notes">
+          <h2>Applied UI/UX Heuristics</h2>
+          <ul>
+            <li>Clear visual hierarchy and scannable key-value card layout</li>
+            <li>Consistent spacing, predictable navigation, and readable contrast</li>
+            <li>Immediate feedback on form submission and inline validation</li>
+          </ul>
+        </div>
+      </section>
+
+      <section id="query-section" class="card form-card">
+        <h2>Quick Mentor Query</h2>
+        <p class="subtext">Submit an academic doubt regarding IWT (26CSE0106) coursework.</p>
+
+        <form id="mentorQueryForm">
+          <div class="form-group">
+            <label for="queryTopic">Topic / Lab Experiment</label>
+            <select id="queryTopic" required>
+              <option value="">Select topic...</option>
+              <option value="HTML5 Forms & Validation">HTML5 Forms &amp; Validation</option>
+              <option value="CSS3 Flexbox & Media Queries">CSS3 Flexbox &amp; Media Queries</option>
+              <option value="Bootstrap 5 Components">Bootstrap 5 Components</option>
+              <option value="GitHub Pages Deployment">GitHub Pages Deployment</option>
+            </select>
+          </div>
+
+          <div class="form-group">
+            <label for="queryPriority">Priority Level</label>
+            <select id="queryPriority" required>
+              <option value="Standard">Standard (24h response)</option>
+              <option value="Lab Review">Before Upcoming Lab</option>
+            </select>
+          </div>
+
+          <div class="form-group">
+            <label for="queryMessage">Your Query</label>
+            <textarea id="queryMessage" rows="4" placeholder="Describe your question clearly..." required></textarea>
+          </div>
+
+          <button type="submit" class="btn-submit">Submit Query</button>
+        </form>
+
+        <div id="queryAlert" class="query-alert" role="alert" hidden></div>
+      </section>
+    </div>
+  </main>
+
+  <footer class="footer">
+    <p>CHITKARA UNIVERSITY &bull; CSE CORE &bull; IWT (26CSE0106)</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

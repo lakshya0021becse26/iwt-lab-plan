@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Practical 11: Inline, Internal &amp; External CSS | CHITKARA UNIVERSITY</title>
+
+  <!-- External CSS -->
+  <link rel="stylesheet" href="style.css">
+
+  <!-- Internal CSS -->
+  <style>
+    .internal-banner {
+      background-color: rgba(16, 185, 129, 0.12);
+      border-left: 5px solid #10B981;
+      padding: 1rem 1.25rem;
+      border-radius: 8px;
+      margin-bottom: 1.25rem;
+    }
+
+    .internal-banner h2 {
+      color: rgb(5, 150, 105);
+      margin-top: 0;
+      letter-spacing: 0.04em;
+    }
+
+    .unit-meter {
+      width: 85%;
+      background-color: #E2E8F0;
+      border-radius: 999px;
+      overflow: hidden;
+      margin-top: 10px;
+    }
+
+    .unit-fill {
+      width: 78%;
+      background-color: rgb(5, 150, 105);
+      color: #FFFFFF;
+      font-size: 0.85rem;
+      font-weight: 700;
+      padding: 6px 14px;
+    }
+  </style>
+</head>
+<body>
+  <header class="external-header">
+    <div class="container">
+      <p class="dept-label">CHITKARA UNIVERSITY &bull; CSE CORE</p>
+      <h1>CSS Cascade: Inline, Internal &amp; External Stylesheets</h1>
+      <p class="sub-line">IWT (26CSE0106) &mdash; Selectors, Color Formats, Units &amp; Typography</p>
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="card">
+      <h2>1. External CSS (<code>style.css</code>)</h2>
+      <p class="typo-demo">
+        External stylesheets separate presentation from HTML structure across multiple pages, controlling
+        <code>font-family</code>, <code>line-height: 1.8</code>, and consistent card elevation.
+      </p>
+      <p class="decorated-text">
+        Demonstrating <code>text-decoration: underline wavy #10B981</code> and uppercase letter spacing.
+      </p>
+    </section>
+
+    <section class="internal-banner">
+      <h2>2. Internal CSS (<code>&lt;style&gt;</code> in <code>&lt;head&gt;</code>)</h2>
+      <p>
+        Styled with <strong>HEX</strong> (<code>#10B981</code>), <strong>RGB</strong> (<code>rgb(5, 150, 105)</code>),
+        <strong>RGBA</strong> (<code>rgba(16, 185, 129, 0.12)</code>), and relative units (<code>rem</code>, <code>em</code>, <code>%</code>).
+      </p>
+      <div class="unit-meter">
+        <div class="unit-fill">Width: 78% of 85% Container</div>
+      </div>
+    </section>
+
+    <section
+      class="card"
+      style="background-color: #334155; color: #FAF9F6; border: 2px solid #10B981; padding: 24px;"
+    >
+      <h2 style="color: #F59E0B; letter-spacing: 1.5px; text-transform: uppercase;">
+        3. Inline CSS (<code>style="..."</code> Attribute)
+      </h2>
+      <p style="font-size: 1.05em; line-height: 1.85; color: #F1F5F9;">
+        This slate card overrides the external <code>.card</code> background and text color using highest-priority
+        <strong>Inline CSS</strong> directly on the HTML element.
+      </p>
+      <p style="margin-bottom: 0; color: #FEF3C7; font-style: italic;">
+        Cascade Priority Order: Inline CSS &gt; Internal/External (last declared wins on equal specificity).
+      </p>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <p>CHITKARA UNIVERSITY &bull; CSE CORE &bull; IWT (26CSE0106)</p>
+  </footer>
+</body>
+</html>

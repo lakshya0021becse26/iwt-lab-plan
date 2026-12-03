@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Practical 13: CSS Box Model Cards | CHITKARA UNIVERSITY - CSE CORE</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="header">
+    <div class="container">
+      <span class="tag">CHITKARA UNIVERSITY &bull; CSE CORE Innovation Hub</span>
+      <h1>CSS Box Model &amp; Side-by-Side Service Cards</h1>
+      <p>IWT (26CSE0106) &mdash; <code>box-sizing: border-box</code>, Margin, Padding, Border &amp; Dimensions</p>
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="cards-row">
+      <article class="service-card card-web">
+        <img src="card_web.png" alt="IWT Web Lab Service Card Graphic" width="480" height="280">
+        <div class="card-body">
+          <span class="pill">Web Studio</span>
+          <h2>IWT Web Engineering Lab</h2>
+          <p>
+            Hands-on campus workshop covering semantic HTML5, responsive CSS3 Grid/Flexbox, and browser debugging tools.
+          </p>
+          <div class="box-metrics">
+            <span>Width: 380px</span>
+            <span>Padding: 20px</span>
+            <span>Border: 3px</span>
+          </div>
+        </div>
+      </article>
+
+      <article class="service-card card-cloud">
+        <img src="card_cloud.png" alt="CSE CORE Studio Service Card Graphic" width="480" height="280">
+        <div class="card-body">
+          <span class="pill">Innovation Hub</span>
+          <h2>CSE CORE Prototyping Studio</h2>
+          <p>
+            Collaborative workspace for building accessible academic portals, UI component systems, and static cloud demos.
+          </p>
+          <div class="box-metrics">
+            <span>Height: auto (min 430px)</span>
+            <span>Margin: 12px</span>
+            <span>border-box</span>
+          </div>
+        </div>
+      </article>
+    </section>
+
+    <section class="box-diagram">
+      <h2>Visual Box Model Breakdown</h2>
+      <div class="layer-margin">
+        Margin (Outer Spacing: 12px)
+        <div class="layer-border">
+          Border (3px solid)
+          <div class="layer-padding">
+            Padding (Inner Cushion: 20px)
+            <div class="layer-content">
+              Content Area (Included inside fixed width via <code>* { box-sizing: border-box; }</code>)
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <p>CHITKARA UNIVERSITY &bull; CSE CORE &bull; IWT (26CSE0106)</p>
+  </footer>
+</body>
+</html>

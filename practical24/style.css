@@ -1,0 +1,123 @@
+:root {
+  --bg-main: #FAF9F6;       /* Soft Cream - Main page background */
+  --bg-card: #FFFFFF;       /* Pure White - Cards, tables, forms & containers */
+  --text-primary: #334155;  /* Slate Grey - Headings and main body text */
+  --text-muted: #64748B;    /* Light Slate - Secondary text, captions, and labels */
+  --accent-main: #10B981;   /* Emerald Green - Icons, borders, accents, hover highlights */
+  --accent-dark: #059669;   /* Deep Emerald - Primary buttons and header banners (high contrast with white text) */
+  --accent-warn: #F59E0B;   /* Amber/Gold - Alerts, notices, badges, and secondary highlights */
+  --border-soft: #E2E8F0;   /* Soft Slate - Subtle card, input, and table borders */
+}
+
+body {
+  font-family: "Segoe UI", system-ui, sans-serif;
+  background-color: var(--bg-main) !important;
+  color: var(--text-primary) !important;
+}
+
+.navbar.bg-dark {
+  background-color: var(--text-primary) !important;
+  border-bottom-color: var(--accent-main) !important;
+}
+
+.navbar .badge.bg-danger {
+  background-color: var(--accent-dark) !important;
+}
+
+.hero-section {
+  background: linear-gradient(135deg, #065f46 0%, var(--accent-dark) 55%, var(--text-primary) 100%) !important;
+  border-bottom: 3px solid var(--accent-main);
+}
+
+.text-light-emphasis {
+  color: #ecfdf5 !important;
+}
+
+.badge.bg-warning {
+  background-color: var(--accent-warn) !important;
+  color: #1e293b !important;
+}
+
+.badge.text-bg-primary {
+  background-color: var(--text-primary) !important;
+  color: #ffffff !important;
+}
+
+.badge.text-bg-danger {
+  background-color: var(--accent-dark) !important;
+  color: #ffffff !important;
+}
+
+.badge.text-bg-success {
+  background-color: var(--accent-main) !important;
+  color: #ffffff !important;
+}
+
+.text-danger {
+  color: var(--accent-dark) !important;
+}
+
+.text-dark {
+  color: var(--text-primary) !important;
+}
+
+.text-secondary,
+.text-muted {
+  color: var(--text-muted) !important;
+}
+
+.card {
+  background-color: var(--bg-card) !important;
+  border: 1px solid var(--border-soft) !important;
+}
+
+.hub-card {
+  border-top: 4px solid var(--accent-main) !important;
+  transition: transform 0.25s ease, box-shadow 0.25s ease;
+}
+
+.hub-card:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 12px 24px rgba(16, 185, 129, 0.16) !important;
+}
+
+.btn-danger {
+  background-color: var(--accent-dark) !important;
+  border-color: var(--accent-dark) !important;
+}
+
+.btn-danger:hover {
+  background-color: var(--accent-main) !important;
+  border-color: var(--accent-main) !important;
+}
+
+.form-control,
+.form-select {
+  border-color: var(--border-soft);
+  color: var(--text-primary);
+}
+
+.form-control:focus,
+.form-select:focus {
+  border-color: var(--accent-main) !important;
+  box-shadow: 0 0 0 0.25rem rgba(16, 185, 129, 0.25) !important;
+}
+
+.alert-success {
+  background-color: #ecfdf5 !important;
+  border-color: var(--accent-main) !important;
+  color: #065f46 !important;
+}
+
+aside .card.bg-dark {
+  background-color: var(--text-primary) !important;
+  border-top: 4px solid var(--accent-main) !important;
+}
+
+aside .text-warning {
+  color: var(--accent-warn) !important;
+}
+
+aside .card.bg-dark code {
+  color: #fef3c7 !important;
+}

@@ -1,0 +1,91 @@
+:root {
+  --bg-main: #FAF9F6;       /* Soft Cream - Main page background */
+  --bg-card: #FFFFFF;       /* Pure White - Cards, tables, forms & containers */
+  --text-primary: #334155;  /* Slate Grey - Headings and main body text */
+  --text-muted: #64748B;    /* Light Slate - Secondary text, captions, and labels */
+  --accent-main: #10B981;   /* Emerald Green - Icons, borders, accents, hover highlights */
+  --accent-dark: #059669;   /* Deep Emerald - Primary buttons and header banners (high contrast with white text) */
+  --accent-warn: #F59E0B;   /* Amber/Gold - Alerts, notices, badges, and secondary highlights */
+  --border-soft: #E2E8F0;   /* Soft Slate - Subtle card, input, and table borders */
+}
+
+body {
+  font-family: "Segoe UI", system-ui, sans-serif;
+  background-color: var(--bg-main) !important;
+  color: var(--text-primary) !important;
+}
+
+header.bg-dark {
+  background: linear-gradient(135deg, #065f46, var(--accent-dark)) !important;
+  border-bottom-color: var(--accent-main) !important;
+}
+
+.text-light-emphasis {
+  color: #ecfdf5 !important;
+}
+
+.badge.bg-danger,
+.badge.text-bg-danger {
+  background-color: var(--accent-warn) !important;
+  color: #1e293b !important;
+}
+
+.badge.text-bg-primary {
+  background-color: var(--accent-dark) !important;
+  color: #ffffff !important;
+}
+
+.badge.text-bg-success {
+  background-color: var(--accent-main) !important;
+  color: #ffffff !important;
+}
+
+.text-danger {
+  color: var(--accent-dark) !important;
+}
+
+.bg-white {
+  background-color: var(--bg-card) !important;
+}
+
+.border {
+  border-color: var(--border-soft) !important;
+}
+
+.bg-primary-subtle {
+  background-color: #ecfdf5 !important;
+  color: #065f46 !important;
+  border: 1px solid #a7f3d0;
+}
+
+.bg-success-subtle {
+  background-color: #fffbeb !important;
+  color: #92400e !important;
+  border: 1px solid #fde68a;
+}
+
+aside .bg-dark {
+  background-color: var(--text-primary) !important;
+  border-top: 4px solid var(--accent-main);
+}
+
+aside .text-warning {
+  color: var(--accent-warn) !important;
+}
+
+.text-secondary,
+.text-muted {
+  color: var(--text-muted) !important;
+}
+
+header.bg-dark code {
+  color: #fef3c7 !important;
+  background-color: rgba(255, 255, 255, 0.16);
+  padding: 2px 6px;
+  border-radius: 4px;
+}
+
+code {
+  font-size: 0.85em;
+  color: var(--accent-dark);
+}

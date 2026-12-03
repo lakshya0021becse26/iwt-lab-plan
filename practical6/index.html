@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Practical 6: Student Registration Portal | CHITKARA UNIVERSITY</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="portal-header">
+    <p class="dept-tag">CHITKARA UNIVERSITY &bull; Department of CSE CORE</p>
+    <h1>Online Student Registration Portal</h1>
+    <p class="sub">IWT (26CSE0106) &mdash; HTML5 Form Controls &amp; Input Elements</p>
+  </header>
+
+  <main class="container">
+    <form class="reg-form" action="#" method="post">
+      <h2>Student Enrollment Details</h2>
+
+      <div class="field-group">
+        <label for="studentName">Student Full Name</label>
+        <input type="text" id="studentName" name="studentName" placeholder="Enter your full name">
+      </div>
+
+      <div class="two-col">
+        <div class="field-group">
+          <label for="rollNo">University Roll Number</label>
+          <input type="text" id="rollNo" name="rollNo" placeholder="e.g., 2610990021">
+        </div>
+
+        <div class="field-group">
+          <label for="email">University Email</label>
+          <input type="email" id="email" name="email" placeholder="e.g., name@chitkara.edu.in">
+        </div>
+      </div>
+
+      <div class="two-col">
+        <div class="field-group">
+          <label for="portalPass">Portal Password</label>
+          <input type="password" id="portalPass" name="portalPass" placeholder="Create portal password">
+        </div>
+
+        <div class="field-group">
+          <label for="program">Program / Branch</label>
+          <select id="program" name="program">
+            <option value="cse-core" selected>B.E. CSE CORE</option>
+            <option value="cse-ai">B.E. CSE (AI &amp; ML)</option>
+            <option value="cse-ds">B.E. CSE (Data Science)</option>
+            <option value="cse-cs">B.E. CSE (Cyber Security)</option>
+          </select>
+        </div>
+      </div>
+
+      <div class="field-group">
+        <span class="group-label">Gender</span>
+        <div class="inline-options">
+          <label class="opt"><input type="radio" name="gender" value="female"> Female</label>
+          <label class="opt"><input type="radio" name="gender" value="male"> Male</label>
+          <label class="opt"><input type="radio" name="gender" value="prefer-not"> Prefer not to say</label>
+        </div>
+      </div>
+
+      <div class="field-group">
+        <span class="group-label">Technical Clubs (Select all that apply)</span>
+        <div class="inline-options">
+          <label class="opt"><input type="checkbox" name="clubs" value="web"> Web Engineering Club</label>
+          <label class="opt"><input type="checkbox" name="clubs" value="coding"> Competitive Coding Society</label>
+          <label class="opt"><input type="checkbox" name="clubs" value="opensource"> Open Source Guild</label>
+          <label class="opt"><input type="checkbox" name="clubs" value="robotics"> Innovation &amp; Robotics Lab</label>
+        </div>
+      </div>
+
+      <div class="field-group">
+        <label for="address">Correspondence Address</label>
+        <textarea id="address" name="address" rows="3" placeholder="Enter your campus or correspondence address"></textarea>
+      </div>
+
+      <div class="btn-row">
+        <button type="submit" class="btn-submit">Submit Registration</button>
+        <button type="reset" class="btn-reset">Reset Form</button>
+      </div>
+    </form>
+  </main>
+
+  <footer class="footer">
+    <p>CHITKARA UNIVERSITY &bull; CSE CORE &bull; IWT (26CSE0106)</p>
+  </footer>
+</body>
+</html>

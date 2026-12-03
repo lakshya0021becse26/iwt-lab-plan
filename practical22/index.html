@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Practical 22: GitHub Pages Static Deployment | CHITKARA UNIVERSITY</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="deploy-header">
+    <div class="container">
+      <span class="tag">CHITKARA UNIVERSITY &bull; CSE CORE | IWT (26CSE0106)</span>
+      <h1>GitHub Pages Static Deployment Guide</h1>
+      <p>Workflow Documentation for <code>cse-core-iwt-portal</code></p>
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="card">
+      <h2>1. Live HTTPS Deployment Structure</h2>
+      <div class="deploy-box">
+        <div>
+          <strong>Repository Name:</strong> <code>cse-core-iwt-portal</code><br>
+          <strong>Live GitHub Pages URL:</strong> <code>https://&lt;github-username&gt;.github.io/cse-core-iwt-portal/</code><br>
+          <strong>Deployment Source:</strong> Branch <code>main</code> &rarr; Folder <code>/ (root)</code>
+        </div>
+        <span class="https-badge">HTTPS Enabled</span>
+      </div>
+
+      <pre class="tree-block">cse-core-iwt-portal/
+├── index.html        &lt;-- Served automatically at root HTTPS URL
+├── style.css         &lt;-- Relative stylesheet path
+├── script.js         &lt;-- Client-side interactivity
+└── assets/           &lt;-- Optimized images &amp; favicon</pre>
+    </section>
+
+    <section class="card">
+      <h2>2. Exact Git Initialization &amp; Push Commands</h2>
+      <p class="muted">Click any copy button below to copy the command block to your clipboard:</p>
+
+      <div class="cmd-block">
+        <div class="cmd-head">
+          <span>Step A: Initialize Local Git Repository &amp; Commit</span>
+          <button type="button" class="copy-btn" data-target="cmd-init">Copy Commands</button>
+        </div>
+        <pre id="cmd-init">git init -b main
+git add .
+git commit -m "Deploy cse-core-iwt-portal static website"</pre>
+      </div>
+
+      <div class="cmd-block">
+        <div class="cmd-head">
+          <span>Step B: Connect Remote &amp; Push to GitHub</span>
+          <button type="button" class="copy-btn" data-target="cmd-push">Copy Commands</button>
+        </div>
+        <pre id="cmd-push">git remote add origin https://github.com/&lt;username&gt;/cse-core-iwt-portal.git
+git push -u origin main</pre>
+      </div>
+
+      <div class="cmd-block">
+        <div class="cmd-head">
+          <span>Step C: Enable GitHub Pages via Repository Settings</span>
+          <button type="button" class="copy-btn" data-target="cmd-pages">Copy Steps</button>
+        </div>
+        <pre id="cmd-pages">Settings -> Pages -> Build and deployment: Deploy from a branch
+Branch: main | Folder: / (root) -> Save</pre>
+      </div>
+
+      <p id="copyFeedback" class="copy-status" aria-live="polite"></p>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <p>CHITKARA UNIVERSITY &bull; CSE CORE &bull; IWT (26CSE0106)</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

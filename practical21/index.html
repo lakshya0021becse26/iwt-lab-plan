@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Practical 21: Performance-Optimized TechFest 2026 | CHITKARA UNIVERSITY</title>
+  <!-- Preload critical hero banner & stylesheet -->
+  <link rel="preload" as="image" href="event_banner.png">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="perf-header">
+    <div class="container">
+      <span class="badge">CHITKARA UNIVERSITY &bull; CSE CORE</span>
+      <h1>TechFest 2026 &mdash; Performance &amp; Cross-Browser Optimized Page</h1>
+      <p>IWT (26CSE0106) &mdash; Resource Preloading, Async Decoding &amp; Vendor Prefixes</p>
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="hero-card">
+      <img
+        src="event_banner.png"
+        alt="CHITKARA UNIVERSITY TechFest 2026 Performance Banner"
+        width="900"
+        height="400"
+        loading="eager"
+        decoding="async"
+        fetchpriority="high"
+      >
+      <div class="hero-caption">
+        <h2>Critical Above-the-Fold Banner Optimization</h2>
+        <p>
+          Preloaded via <code>&lt;link rel="preload" as="image" href="event_banner.png"&gt;</code> with explicit
+          <code>width</code>/<code>height</code> attributes to prevent Cumulative Layout Shift (CLS = 0) and
+          <code>decoding="async"</code> for smooth non-blocking rendering.
+        </p>
+      </div>
+    </section>
+
+    <section class="card">
+      <h2>Cross-Browser Testing &amp; Optimization Summary</h2>
+      <div class="table-wrap">
+        <table>
+          <thead>
+            <tr>
+              <th>Optimization Technique</th>
+              <th>Implementation Detail</th>
+              <th>Browser Compatibility</th>
+              <th>Performance Benefit</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>Resource Preloading</td>
+              <td><code>&lt;link rel="preload" as="image" href="event_banner.png"&gt;</code></td>
+              <td>Chrome, Edge, Firefox, Safari</td>
+              <td>Improves Largest Contentful Paint (LCP)</td>
+            </tr>
+            <tr>
+              <td>Explicit Image Dimensions</td>
+              <td><code>width="900" height="400"</code> + <code>loading="eager"</code></td>
+              <td>All modern HTML5 browsers</td>
+              <td>Eliminates layout shift (CLS = 0)</td>
+            </tr>
+            <tr>
+              <td>Async Image Decoding</td>
+              <td><code>decoding="async"</code> on hero graphic</td>
+              <td>Chrome, Edge, Firefox, Safari</td>
+              <td>Keeps main UI thread responsive</td>
+            </tr>
+            <tr>
+              <td>Vendor-Prefixed CSS3</td>
+              <td><code>-webkit-transition</code>, <code>-moz-transition</code>, <code>-webkit-transform</code></td>
+              <td>Blink, WebKit, Gecko engines</td>
+              <td>Consistent hover transitions across browsers</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <p>CHITKARA UNIVERSITY &bull; CSE CORE &bull; IWT (26CSE0106)</p>
+  </footer>
+</body>
+</html>

@@ -1,0 +1,146 @@
+:root {
+  --bg-main: #FAF9F6;       /* Soft Cream - Main page background */
+  --bg-card: #FFFFFF;       /* Pure White - Cards, tables, forms & containers */
+  --text-primary: #334155;  /* Slate Grey - Headings and main body text */
+  --text-muted: #64748B;    /* Light Slate - Secondary text, captions, and labels */
+  --accent-main: #10B981;   /* Emerald Green - Icons, borders, accents, hover highlights */
+  --accent-dark: #059669;   /* Deep Emerald - Primary buttons and header banners (high contrast with white text) */
+  --accent-warn: #F59E0B;   /* Amber/Gold - Alerts, notices, badges, and secondary highlights */
+  --border-soft: #E2E8F0;   /* Soft Slate - Subtle card, input, and table borders */
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: "Segoe UI", system-ui, sans-serif;
+  background-color: var(--bg-main);
+  color: var(--text-primary);
+  line-height: 1.65;
+}
+
+.container {
+  max-width: 960px;
+  margin: 0 auto;
+  padding: 0 20px;
+}
+
+.header {
+  background: linear-gradient(135deg, #065f46, var(--accent-dark));
+  color: #ffffff;
+  padding: 28px 0 20px;
+  border-bottom: 3px solid var(--accent-main);
+}
+
+.badge {
+  display: inline-block;
+  background: rgba(255, 255, 255, 0.16);
+  padding: 4px 12px;
+  border-radius: 999px;
+  font-size: 0.8rem;
+  font-weight: 600;
+  margin-bottom: 10px;
+}
+
+.header h1 {
+  margin: 0 0 14px;
+  font-size: 1.75rem;
+}
+
+.internal-nav {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+
+.internal-nav a {
+  color: #ffffff;
+  text-decoration: none;
+  background: rgba(255, 255, 255, 0.14);
+  padding: 6px 14px;
+  border-radius: 6px;
+  font-size: 0.9rem;
+  font-weight: 600;
+}
+
+.internal-nav a:hover {
+  background: var(--bg-card);
+  color: var(--accent-dark);
+}
+
+.card {
+  background: var(--bg-card);
+  border: 1px solid var(--border-soft);
+  border-radius: 10px;
+  padding: 24px;
+  margin-top: 22px;
+  box-shadow: 0 3px 12px rgba(51, 65, 85, 0.06);
+}
+
+.card h2 {
+  margin-top: 0;
+  color: var(--accent-dark);
+  border-bottom: 2px solid #d1fae5;
+  padding-bottom: 6px;
+}
+
+.objectives-list li,
+.syllabus-tree li {
+  margin-bottom: 8px;
+}
+
+.syllabus-tree ul {
+  margin-top: 6px;
+  margin-bottom: 10px;
+  color: var(--text-muted);
+}
+
+.table-wrap {
+  overflow-x: auto;
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 10px;
+}
+
+th, td {
+  padding: 11px 14px;
+  border: 1px solid var(--border-soft);
+  text-align: left;
+}
+
+thead th {
+  background: var(--text-primary);
+  color: #ffffff;
+}
+
+tbody tr:nth-child(even) {
+  background: var(--bg-main);
+}
+
+.back-top {
+  margin-top: 16px;
+  margin-bottom: 0;
+}
+
+.back-top a {
+  color: var(--accent-dark);
+  font-weight: 600;
+  text-decoration: none;
+}
+
+.back-top a:hover {
+  color: var(--accent-main);
+}
+
+.footer {
+  text-align: center;
+  padding: 20px;
+  margin-top: 24px;
+  color: var(--text-muted);
+  font-size: 0.88rem;
+}

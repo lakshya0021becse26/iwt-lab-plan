@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Practical 14: Campus Cafe Flexbox Menu | CHITKARA UNIVERSITY</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="cafe-header">
+    <div class="container header-flex">
+      <div>
+        <span class="brand-badge">CHITKARA UNIVERSITY &bull; CSE CORE | IWT</span>
+        <h1>CHITKARA UNIVERSITY Campus Cafe</h1>
+        <p>Responsive Food Menu Built with CSS Flexbox (<code>26CSE0106</code>)</p>
+      </div>
+      <div class="open-pill">Fresh &amp; Campus-Ready</div>
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="menu-intro">
+      <h2>Today's Flex Menu Board</h2>
+      <p>Resize your browser window or switch to Tablet/Mobile view to observe <code>flex-wrap: wrap</code> and <code>flex: 1 1 230px</code> in action.</p>
+    </section>
+
+    <section class="menu-flex" aria-label="Campus Cafe Menu Items">
+      <article class="dish-card">
+        <img src="dish_coffee.png" alt="Espresso Brew Coffee" width="400" height="260">
+        <div class="dish-info">
+          <div class="dish-top">
+            <h3>Espresso Brew</h3>
+            <span class="price">&#8377;90</span>
+          </div>
+          <p>Freshly roasted medium-dark espresso served hot with velvety crema.</p>
+          <span class="category">Beverages</span>
+        </div>
+      </article>
+
+      <article class="dish-card">
+        <img src="dish_pasta.png" alt="Herb Penne Pasta" width="400" height="260">
+        <div class="dish-info">
+          <div class="dish-top">
+            <h3>Herb Penne Pasta</h3>
+            <span class="price">&#8377;160</span>
+          </div>
+          <p>Al dente penne tossed in slow-simmered tomato basil sauce and herbs.</p>
+          <span class="category">Hot Bowls</span>
+        </div>
+      </article>
+
+      <article class="dish-card">
+        <img src="dish_sandwich.png" alt="Grilled Club Sandwich" width="400" height="260">
+        <div class="dish-info">
+          <div class="dish-top">
+            <h3>Grilled Club</h3>
+            <span class="price">&#8377;130</span>
+          </div>
+          <p>Toasted multigrain sandwich layered with crisp garden vegetables and mint spread.</p>
+          <span class="category">Snacks</span>
+        </div>
+      </article>
+
+      <article class="dish-card">
+        <img src="dish_smoothie.png" alt="Berry Yogurt Smoothie" width="400" height="260">
+        <div class="dish-info">
+          <div class="dish-top">
+            <h3>Berry Smoothie</h3>
+            <span class="price">&#8377;120</span>
+          </div>
+          <p>Chilled mixed berry and yogurt blend topped with chia seeds.</p>
+          <span class="category">Coolers</span>
+        </div>
+      </article>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <p>CHITKARA UNIVERSITY Campus Cafe &bull; CSE CORE &bull; IWT (26CSE0106)</p>
+  </footer>
+</body>
+</html>

@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Practical 15: Responsive Campus News Portal | CHITKARA UNIVERSITY</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="news-masthead">
+    <div class="wrapper">
+      <div class="masthead-top">
+        <span class="edition">CHITKARA UNIVERSITY &bull; CSE CORE Chronicle</span>
+        <span class="device-indicator" aria-live="polite"></span>
+      </div>
+      <h1>Campus &amp; Technology News Portal</h1>
+      <p>Responsive Viewport Design with <code>@media</code> Breakpoints (&gt;900px, &le;900px, &le;600px) &bull; IWT (26CSE0106)</p>
+    </div>
+  </header>
+
+  <nav class="news-nav" aria-label="News Categories">
+    <div class="wrapper nav-row">
+      <a href="#top-story">Top Story</a>
+      <a href="#campus-briefs">Department Briefs</a>
+      <a href="#breakpoints">Breakpoint Guide</a>
+    </div>
+  </nav>
+
+  <main class="wrapper news-grid">
+    <section id="top-story" class="lead-story">
+      <img src="news_hero.png" alt="CHITKARA UNIVERSITY CSE CORE HackDay Hero Banner" width="800" height="400">
+      <div class="story-content">
+        <span class="cat-badge">FEATURED</span>
+        <h2>CSE CORE Students Showcase Responsive Web Portals in IWT (26CSE0106)</h2>
+        <p>
+          First-year undergraduate teams at <strong>CHITKARA UNIVERSITY</strong> demonstrated fluid mobile-first
+          layouts built with viewport units (<code>vw</code>, <code>vh</code>), relative typography (<code>rem</code>),
+          and responsive breakpoints adapting across desktop, tablet, and smartphone screens.
+        </p>
+      </div>
+    </section>
+
+    <aside id="campus-briefs" class="sidebar-news">
+      <h2>Latest CSE CORE Briefs</h2>
+      <article class="brief-item">
+        <h3>W3C HTML5 &amp; CSS3 Audit Lab</h3>
+        <p>All 1st-semester portals verified cleanly for semantic landmarks and zero horizontal overflow at 375px width.</p>
+      </article>
+      <article class="brief-item">
+        <h3>GitHub Pages Static Deployment</h3>
+        <p>Student engineering portals configured with custom stylesheets and clean relative asset paths.</p>
+      </article>
+      <article id="breakpoints" class="brief-item">
+        <h3>Active Media Query Rules</h3>
+        <ul>
+          <li><strong>Desktop (&gt;900px):</strong> 2-column grid (65% / 35%)</li>
+          <li><strong>Tablet (&le;900px):</strong> Stacked layout + 2-col briefs</li>
+          <li><strong>Mobile (&le;600px):</strong> Vertical nav + compact hero</li>
+        </ul>
+      </article>
+    </aside>
+  </main>
+
+  <footer class="footer">
+    <p>CHITKARA UNIVERSITY &bull; CSE CORE &bull; IWT (26CSE0106)</p>
+  </footer>
+</body>
+</html>

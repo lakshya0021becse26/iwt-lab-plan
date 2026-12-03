@@ -1,0 +1,190 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="CHITKARA UNIVERSITY CSE CORE Innovation & IWT Hub Capstone Mini Project for Course 26CSE0106.">
+  <title>Practical 24: CSE CORE Innovation &amp; IWT Hub | CHITKARA UNIVERSITY</title>
+  <link
+    href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css"
+    rel="stylesheet"
+    integrity="sha384-QWTKZyjpPEjISv5WaRU9OFeRpok6YctnYmDr5pNlyT2bRjXh0JMhjY6hW+ALEwIH"
+    crossorigin="anonymous"
+  >
+  <link rel="stylesheet" href="style.css">
+</head>
+<body class="bg-light">
+  <!-- Semantic Header & Responsive Bootstrap 5 Navbar -->
+  <header>
+    <nav class="navbar navbar-expand-lg navbar-dark bg-dark border-bottom border-danger border-3">
+      <div class="container">
+        <a class="navbar-brand fw-bold" href="#hub-hero">
+          <span class="badge bg-danger me-2">CU</span>CSE CORE Innovation &amp; IWT Hub
+        </a>
+        <button
+          class="navbar-toggler"
+          type="button"
+          data-bs-toggle="collapse"
+          data-bs-target="#hubNav"
+          aria-controls="hubNav"
+          aria-expanded="false"
+          aria-label="Toggle navigation"
+        >
+          <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse" id="hubNav">
+          <ul class="navbar-nav ms-auto">
+            <li class="nav-item"><a class="nav-link active" href="#tracks">Innovation Tracks</a></li>
+            <li class="nav-item"><a class="nav-link" href="#club-register">Club Registration</a></li>
+            <li class="nav-item"><a class="nav-link" href="#deployment">GitHub Pages Ready</a></li>
+          </ul>
+        </div>
+      </div>
+    </nav>
+  </header>
+
+  <main>
+    <!-- Hero Showcase -->
+    <section id="hub-hero" class="hero-section py-5 text-white">
+      <div class="container">
+        <div class="row align-items-center g-4">
+          <div class="col-lg-6">
+            <span class="badge bg-warning text-dark mb-2">CHITKARA UNIVERSITY &bull; Course: 26CSE0106</span>
+            <h1 class="display-6 fw-bold mb-3">CSE CORE Innovation &amp; IWT Hub</h1>
+            <p class="lead text-light-emphasis mb-4">
+              Capstone Mini Project uniting semantic HTML5, custom CSS3 hover transitions, Bootstrap 5 grid &amp; cards,
+              interactive form validation, and GitHub Pages deployment readiness.
+            </p>
+            <div class="d-flex flex-wrap gap-2">
+              <a href="#club-register" class="btn btn-danger btn-lg">Join a Technical Club</a>
+              <a href="#tracks" class="btn btn-outline-light btn-lg">Explore Tracks</a>
+            </div>
+          </div>
+          <div class="col-lg-6">
+            <img
+              src="hub_banner.png"
+              alt="CHITKARA UNIVERSITY CSE CORE Innovation & IWT Hub Capstone Banner"
+              class="img-fluid rounded-4 shadow-lg border border-secondary"
+              width="900"
+              height="400"
+            >
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Bootstrap 5 Cards with Custom CSS3 Transitions -->
+    <section id="tracks" class="container my-5">
+      <div class="text-center mb-4">
+        <h2 class="fw-bold text-dark">Department of CSE CORE Focus Tracks</h2>
+        <p class="text-secondary">Interactive skill verticals under IWT (Course: 26CSE0106)</p>
+      </div>
+      <div class="row g-4">
+        <article class="col-md-4">
+          <div class="card hub-card h-100 border-0 shadow-sm">
+            <div class="card-body p-4">
+              <span class="badge text-bg-primary mb-2">HTML5 &amp; ARIA</span>
+              <h3 class="h5 fw-bold">Semantic Web Architecture</h3>
+              <p class="text-secondary small mb-0">
+                Accessible landmarks, SEO metadata, structured forms, and WCAG keyboard contrast practices.
+              </p>
+            </div>
+          </div>
+        </article>
+        <article class="col-md-4">
+          <div class="card hub-card h-100 border-0 shadow-sm">
+            <div class="card-body p-4">
+              <span class="badge text-bg-danger mb-2">CSS3 &amp; Bootstrap 5</span>
+              <h3 class="h5 fw-bold">Responsive UI Engineering</h3>
+              <p class="text-secondary small mb-0">
+                Flexbox, 12-column grids, media queries, CSS3 transforms, and clean visual feedback states.
+              </p>
+            </div>
+          </div>
+        </article>
+        <article class="col-md-4">
+          <div class="card hub-card h-100 border-0 shadow-sm">
+            <div class="card-body p-4">
+              <span class="badge text-bg-success mb-2">GitHub Pages</span>
+              <h3 class="h5 fw-bold">Deployment &amp; Auditing</h3>
+              <p class="text-secondary small mb-0">
+                W3C markup validation, asset optimization, HTTPS static publishing, and ongoing link audits.
+              </p>
+            </div>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- Interactive Club Registration Form + Deployment Readiness -->
+    <section id="club-register" class="container mb-5">
+      <div class="row g-4">
+        <div class="col-lg-7">
+          <div class="card border-0 shadow-sm rounded-3">
+            <div class="card-body p-4">
+              <h2 class="h4 fw-bold text-danger mb-3">Interactive CSE CORE Club Registration</h2>
+              <form id="hubRegForm">
+                <div class="row g-3 mb-3">
+                  <div class="col-md-6">
+                    <label for="memberName" class="form-label fw-semibold">Student Name</label>
+                    <input type="text" id="memberName" class="form-control" value="Lakshya Sharma" required>
+                  </div>
+                  <div class="col-md-6">
+                    <label for="memberRoll" class="form-label fw-semibold">Roll Number</label>
+                    <input type="text" id="memberRoll" class="form-control" value="2610990021" pattern="[0-9]{10}" required>
+                  </div>
+                </div>
+
+                <div class="row g-3 mb-3">
+                  <div class="col-md-6">
+                    <label for="memberEmail" class="form-label fw-semibold">University Email</label>
+                    <input type="email" id="memberEmail" class="form-control" value="lakshya0021.becse26@chitkara.edu.in" required>
+                  </div>
+                  <div class="col-md-6">
+                    <label for="clubSelect" class="form-label fw-semibold">Select Innovation Club</label>
+                    <select id="clubSelect" class="form-select" required>
+                      <option value="">Choose club...</option>
+                      <option value="Web Engineering & UI Guild">Web Engineering &amp; UI Guild</option>
+                      <option value="Open Source & GitHub Club">Open Source &amp; GitHub Club</option>
+                      <option value="Cloud & Performance Lab">Cloud &amp; Performance Lab</option>
+                    </select>
+                  </div>
+                </div>
+
+                <button type="submit" class="btn btn-danger px-4">Register for Club</button>
+              </form>
+              <div id="hubAlert" class="alert alert-success mt-3 mb-0 d-none" role="alert"></div>
+            </div>
+          </div>
+        </div>
+
+        <aside id="deployment" class="col-lg-5">
+          <div class="card border-0 shadow-sm rounded-3 bg-dark text-white h-100">
+            <div class="card-body p-4">
+              <h2 class="h5 text-warning fw-bold mb-3">GitHub Pages Readiness Checklist</h2>
+              <ul class="list-unstyled small mb-0">
+                <li class="mb-2">&check; Semantic HTML5 &amp; relative file paths</li>
+                <li class="mb-2">&check; Responsive across Desktop, 768px &amp; 375px</li>
+                <li class="mb-2">&check; Zero broken assets or external dead links</li>
+                <li class="mb-2">&check; Course Metadata: <code>IWT (26CSE0106)</code></li>
+                <li>&check; Institution: <code>CHITKARA UNIVERSITY (CSE CORE)</code></li>
+              </ul>
+            </div>
+          </div>
+        </aside>
+      </div>
+    </section>
+  </main>
+
+  <footer class="bg-white border-top py-3 text-center text-muted small">
+    CHITKARA UNIVERSITY &bull; Department of CSE CORE &bull; IWT (Course: 26CSE0106)
+  </footer>
+
+  <script
+    src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"
+    integrity="sha384-YvpcrYf0tY3lHB60NNkmXc5s9fDVZLESaAA55NDzOxhy9GkcIdslK1eN7N6jIeHz"
+    crossorigin="anonymous"
+  ></script>
+  <script src="script.js"></script>
+</body>
+</html>

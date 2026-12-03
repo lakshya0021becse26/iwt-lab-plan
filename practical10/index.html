@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Practical 10: Accessible Student Portal (WCAG/ARIA) | CHITKARA UNIVERSITY</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <a href="#main-content" class="skip-link">Skip to main content</a>
+
+  <header class="site-header" role="banner">
+    <div class="container header-flex">
+      <img
+        src="logo.png"
+        alt="Official CHITKARA UNIVERSITY CSE CORE emblem"
+        width="72"
+        height="72"
+        class="emblem"
+      >
+      <div>
+        <p class="uni-tag">CHITKARA UNIVERSITY &bull; CSE CORE</p>
+        <h1 id="portal-title">Accessible Student Portal</h1>
+        <p class="subtitle">WCAG 2.1 &amp; ARIA Best Practices &bull; IWT (26CSE0106)</p>
+      </div>
+    </div>
+  </header>
+
+  <nav class="nav-bar" role="navigation" aria-label="Accessible Portal Navigation">
+    <div class="container nav-inner">
+      <a href="#main-content" accesskey="m">Main Content (Alt+M)</a>
+      <a href="#support-form" accesskey="f">Support Form (Alt+F)</a>
+      <a href="#shortcuts-info" accesskey="s">Shortcuts Guide (Alt+S)</a>
+    </div>
+  </nav>
+
+  <main id="main-content" class="container" role="main" tabindex="-1" aria-labelledby="portal-title">
+    <section id="shortcuts-info" class="card" role="region" aria-labelledby="a11y-heading">
+      <h2 id="a11y-heading">Implemented WCAG &amp; ARIA Features</h2>
+      <ul class="a11y-list">
+        <li><strong>Skip Link:</strong> Press <kbd>Tab</kbd> at page load to jump straight to <code>#main-content</code>.</li>
+        <li><strong>ARIA Landmarks &amp; Labels:</strong> <code>role="banner"</code>, <code>role="navigation"</code>, <code>role="main"</code>, <code>aria-labelledby</code>, and <code>aria-describedby</code>.</li>
+        <li><strong>Access Keys:</strong> <code>Alt+M</code> (Main), <code>Alt+F</code> (Form), and <code>Alt+S</code> (Shortcuts).</li>
+        <li><strong>High-Contrast Focus Ring:</strong> Distinct 3px amber outline on all focusable elements.</li>
+      </ul>
+    </section>
+
+    <section id="support-form" class="card" role="region" aria-labelledby="form-heading">
+      <h2 id="form-heading">Accessible Student Verification Form</h2>
+      <form action="#" method="post" aria-label="Student Verification Form">
+        <div class="field-group">
+          <label for="studentFullName">Student Full Name <span aria-hidden="true">*</span></label>
+          <input
+            type="text"
+            id="studentFullName"
+            name="studentFullName"
+            value="Lakshya Sharma"
+            required
+            aria-required="true"
+            aria-describedby="name-help"
+          >
+          <p id="name-help" class="help-text">Enter your registered name at CHITKARA UNIVERSITY.</p>
+        </div>
+
+        <div class="field-group">
+          <label for="uniRoll">University Roll Number <span aria-hidden="true">*</span></label>
+          <input
+            type="text"
+            id="uniRoll"
+            name="uniRoll"
+            value="2610990021"
+            required
+            aria-required="true"
+            aria-describedby="roll-help"
+          >
+          <p id="roll-help" class="help-text">10-digit CSE CORE roll number for IWT (26CSE0106).</p>
+        </div>
+
+        <div class="field-group">
+          <label for="a11yPreference">Accessibility Support Preference</label>
+          <select id="a11yPreference" name="a11yPreference" aria-describedby="pref-help">
+            <option value="standard">Standard Keyboard Navigation</option>
+            <option value="high-contrast">High-Contrast Visual Mode</option>
+            <option value="screen-reader">Screen Reader Verbose Prompts</option>
+          </select>
+          <p id="pref-help" class="help-text">Choose your preferred assistive interaction mode.</p>
+        </div>
+
+        <button type="submit" class="btn-submit" aria-label="Submit Accessible Student Verification Form">
+          Verify Details
+        </button>
+      </form>
+    </section>
+  </main>
+
+  <footer class="footer" role="contentinfo">
+    <p>CHITKARA UNIVERSITY &bull; CSE CORE &bull; IWT (26CSE0106) &bull; Accessible Portal</p>
+  </footer>
+</body>
+</html>

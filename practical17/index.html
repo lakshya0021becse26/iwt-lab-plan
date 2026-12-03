@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Practical 17: CSS3 Transforms, Transitions &amp; Keyframes | CHITKARA UNIVERSITY</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="hero">
+    <div class="container">
+      <span class="pulse-badge">CHITKARA UNIVERSITY &bull; CSE CORE &bull; LIVE CSS3 SHOWCASE</span>
+      <h1>Interactive CSS3 Transforms, Transitions &amp; Keyframes</h1>
+      <p>Hover over cards, images, and action buttons to preview smooth CSS3 motion (<code>IWT - 26CSE0106</code>)</p>
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="showcase-grid">
+      <article class="fx-card">
+        <div class="img-wrap">
+          <img src="showcase_ai.png" alt="CSS3 Transforms Showcase Card" width="480" height="280">
+        </div>
+        <div class="fx-body">
+          <h2>Transform: Scale &amp; Lift</h2>
+          <p>Hovering smoothly elevates the card using <code>translateY(-8px)</code> while zooming the graphic via <code>scale(1.06)</code>.</p>
+          <a href="#preview-note" class="fx-btn">Explore Transform</a>
+        </div>
+      </article>
+
+      <article class="fx-card rotate-card">
+        <div class="img-wrap">
+          <img src="showcase_web.png" alt="CSS3 Transitions Showcase Card" width="480" height="280">
+        </div>
+        <div class="fx-body">
+          <h2>Smooth Transitions</h2>
+          <p>Demonstrates cubic-bezier timing functions and subtle <code>rotate(-1.5deg)</code> hover tilt with shadow depth.</p>
+          <a href="#preview-note" class="fx-btn">Inspect Transition</a>
+        </div>
+      </article>
+
+      <article class="fx-card">
+        <div class="img-wrap">
+          <img src="showcase_sec.png" alt="CSS3 Keyframes Pulse Showcase Card" width="480" height="280">
+        </div>
+        <div class="fx-body">
+          <h2>@keyframes Pulse Animation</h2>
+          <p>Combines continuous <code>@keyframes</code> pulse glow on status badges with crisp hover button transitions.</p>
+          <a href="#preview-note" class="fx-btn pulse-btn">Active Animation</a>
+        </div>
+      </article>
+    </section>
+
+    <section id="preview-note" class="summary-bar">
+      <strong>CSS3 Properties Used:</strong>
+      <code>transform: scale() / rotate() / translateY()</code> &bull;
+      <code>transition: all 0.35s cubic-bezier(...)</code> &bull;
+      <code>@keyframes pulseGlow</code>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <p>CHITKARA UNIVERSITY &bull; CSE CORE &bull; IWT (26CSE0106)</p>
+  </footer>
+</body>
+</html>

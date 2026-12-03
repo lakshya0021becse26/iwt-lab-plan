@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Practical 7: Validated Student Registration | CHITKARA UNIVERSITY</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="portal-header">
+    <span class="tag">CHITKARA UNIVERSITY &bull; CSE CORE</span>
+    <h1>Enhanced Registration Form with HTML5 Validation</h1>
+    <p>IWT (26CSE0106) &mdash; Built-in Constraint Attributes &amp; CSS <code>:valid</code> / <code>:invalid</code> Feedback</p>
+  </header>
+
+  <main class="container">
+    <form id="validatedForm" class="card-form" action="#" method="post">
+      <h2>Validated Enrollment Form</h2>
+      <p class="hint">Green border indicates valid input; red border indicates missing or invalid format.</p>
+
+      <div class="field">
+        <label for="fullName">Full Name <span class="req">*</span></label>
+        <input
+          type="text"
+          id="fullName"
+          name="fullName"
+          value="Lakshya Sharma"
+          minlength="3"
+          maxlength="50"
+          pattern="[A-Za-z ]+"
+          required
+        >
+        <small>3–50 alphabetic characters only.</small>
+      </div>
+
+      <div class="grid-2">
+        <div class="field">
+          <label for="rollNumber">10-Digit Roll Number <span class="req">*</span></label>
+          <input
+            type="text"
+            id="rollNumber"
+            name="rollNumber"
+            value="2610990021"
+            pattern="[0-9]{10}"
+            minlength="10"
+            maxlength="10"
+            required
+          >
+          <small>Exactly 10 numeric digits (e.g., 2610990021).</small>
+        </div>
+
+        <div class="field">
+          <label for="semester">Semester (1 to 8) <span class="req">*</span></label>
+          <input
+            type="number"
+            id="semester"
+            name="semester"
+            value="1"
+            min="1"
+            max="8"
+            required
+          >
+          <small>Numeric value between 1 and 8.</small>
+        </div>
+      </div>
+
+      <div class="grid-2">
+        <div class="field">
+          <label for="uniEmail">University Email <span class="req">*</span></label>
+          <input
+            type="email"
+            id="uniEmail"
+            name="uniEmail"
+            value="lakshya0021.becse26@chitkara.edu.in"
+            required
+          >
+          <small>Must be a valid email address.</small>
+        </div>
+
+        <div class="field">
+          <label for="mobile">10-Digit Contact Number <span class="req">*</span></label>
+          <input
+            type="tel"
+            id="mobile"
+            name="mobile"
+            placeholder="9876543210"
+            value="9876543210"
+            pattern="[6-9][0-9]{9}"
+            minlength="10"
+            maxlength="10"
+            required
+          >
+          <small>10-digit mobile number starting with 6–9.</small>
+        </div>
+      </div>
+
+      <div class="field">
+        <label for="coursePassword">Portal Password <span class="req">*</span></label>
+        <input
+          type="password"
+          id="coursePassword"
+          name="coursePassword"
+          placeholder="Minimum 8 characters"
+          minlength="8"
+          maxlength="24"
+          required
+        >
+        <small>Length between 8 and 24 characters.</small>
+      </div>
+
+      <div class="actions">
+        <button type="submit" class="btn-primary">Validate &amp; Submit</button>
+        <button type="reset" class="btn-secondary">Reset</button>
+      </div>
+
+      <div id="validationFeedback" class="feedback" aria-live="polite"></div>
+    </form>
+  </main>
+
+  <footer class="footer">
+    <p>CHITKARA UNIVERSITY &bull; CSE CORE &bull; IWT (26CSE0106)</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

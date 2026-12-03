@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Practical 20: Debugged &amp; W3C-Validated Portal | CHITKARA UNIVERSITY</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <!-- Fixed Flex Header with Balanced Alignment -->
+  <header class="portal-header">
+    <div class="container header-bar">
+      <div class="brand-block">
+        <span class="badge-pill">CHITKARA UNIVERSITY &bull; CSE CORE</span>
+        <h1>Debugged &amp; W3C-Validated Web Portal</h1>
+      </div>
+      <nav class="header-nav" aria-label="Validated Portal Navigation">
+        <a href="#fixes">Resolved Bugs</a>
+        <a href="#audit-table">W3C Audit Table</a>
+        <a href="https://validator.w3.org/" target="_blank" rel="noopener noreferrer">W3C Validator &nearr;</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container">
+    <section id="fixes" class="card">
+      <h2>1. Key Fixes Applied After DevTools &amp; W3C Inspection</h2>
+      <div class="fixes-grid">
+        <article class="fix-item">
+          <h3>Fixed Flex Header Alignment</h3>
+          <p>Added <code>display: flex</code>, <code>align-items: center</code>, <code>justify-content: space-between</code>, and <code>flex-wrap: wrap</code> so navigation links never wrap awkwardly or overflow on narrow screens.</p>
+        </article>
+        <article class="fix-item">
+          <h3>Valid Links &amp; Semantic Landmarks</h3>
+          <p>Replaced placeholder empty <code>href=""</code> attributes with valid section anchors and external links carrying <code>rel="noopener noreferrer"</code>.</p>
+        </article>
+        <article class="fix-item">
+          <h3>Clean HTML5 &amp; CSS3 Syntax</h3>
+          <p>Eliminated unclosed tags, duplicate IDs, and missing CSS semicolons so both HTML5 and CSS3 pass validation cleanly.</p>
+        </article>
+      </div>
+    </section>
+
+    <section id="audit-table" class="card">
+      <h2>2. DevTools Debugging &amp; W3C Validation Audit</h2>
+      <div class="table-wrap">
+        <table>
+          <thead>
+            <tr>
+              <th>Check Category</th>
+              <th>Issue Detected (Before)</th>
+              <th>Resolution Implemented (After)</th>
+              <th>Status</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>Document Structure</td>
+              <td>Missing <code>&lt;!DOCTYPE html&gt;</code> &amp; <code>lang</code> attribute</td>
+              <td>Added HTML5 doctype, <code>lang="en"</code>, and UTF-8 charset</td>
+              <td><span class="status-pass">Passed</span></td>
+            </tr>
+            <tr>
+              <td>Header Flexbox Layout</td>
+              <td>Nav links collided with title at 768px width</td>
+              <td>Applied <code>flex-wrap: wrap</code> &amp; responsive <code>gap</code></td>
+              <td><span class="status-pass">Passed</span></td>
+            </tr>
+            <tr>
+              <td>Link &amp; Asset Integrity</td>
+              <td>Unverified relative URLs &amp; missing <code>alt</code> attributes</td>
+              <td>Verified all internal anchors, external links, and <code>alt</code> text</td>
+              <td><span class="status-pass">Passed</span></td>
+            </tr>
+            <tr>
+              <td>CSS3 Syntax Validation</td>
+              <td>Missing vendor-independent fallback &amp; invalid unit</td>
+              <td>Corrected property syntax; 0 CSS Validator errors</td>
+              <td><span class="status-pass">Passed</span></td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <p>CHITKARA UNIVERSITY &bull; CSE CORE &bull; IWT (26CSE0106) &bull; W3C Validated Build</p>
+  </footer>
+</body>
+</html>

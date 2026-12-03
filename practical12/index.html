@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Practical 12: CSS Selectors, Specificity &amp; Inheritance | CHITKARA UNIVERSITY</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="header">
+    <div class="container">
+      <span class="badge">CHITKARA UNIVERSITY &bull; CSE CORE</span>
+      <h1>Student Academic Profile &mdash; Selectors &amp; Specificity</h1>
+      <p>IWT (Course Code: 26CSE0106)</p>
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="profile-card">
+      <h2>1. Profile Card (Child &amp; Descendant Selectors)</h2>
+      <p>
+        <strong>Student:</strong> Lakshya Sharma &bull;
+        <strong>Roll No.:</strong> 2610990021 &bull;
+        <strong>Department:</strong> CSE CORE
+      </p>
+      <ul class="course-list">
+        <li><code>IWT (26CSE0106)</code> &mdash; Introduction to Web Technologies</li>
+        <li><code>CSE CORE Lab</code> &mdash; Semantic HTML5 &amp; CSS3 Architecture</li>
+        <li><code>Web Validation</code> &mdash; Standards Compliance &amp; Accessibility</li>
+      </ul>
+      <p>
+        Reference Portal:
+        <a href="https://www.chitkara.edu.in" target="_blank" rel="noopener noreferrer">
+          CHITKARA UNIVERSITY Official Site (Attribute Selector Match)
+        </a>
+      </p>
+    </section>
+
+    <section class="profile-card">
+      <h2>2. CSS Specificity Battle (0,0,1 vs 0,1,0 vs 1,0,0)</h2>
+      <p id="academic-highlight" class="highlight-box">
+        This paragraph matches THREE rules simultaneously: element <code>p</code> (<strong>0,0,1</strong>),
+        class <code>.highlight-box</code> (<strong>0,1,0</strong>), and ID <code>#academic-highlight</code> (<strong>1,0,0</strong>).
+        The ID selector wins and applies the crimson border &amp; deep navy background!
+      </p>
+
+      <table>
+        <thead>
+          <tr>
+            <th>Selector Type</th>
+            <th>Example</th>
+            <th>Specificity Score</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>Element Selector</td>
+            <td><code>p</code></td>
+            <td><code>0,0,1</code></td>
+          </tr>
+          <tr>
+            <td>Class / Attribute Selector</td>
+            <td><code>.highlight-box</code>, <code>a[target="_blank"]</code></td>
+            <td><code>0,1,0</code></td>
+          </tr>
+          <tr>
+            <td>Combined Descendant</td>
+            <td><code>.course-list li</code></td>
+            <td><code>0,1,1</code></td>
+          </tr>
+          <tr>
+            <td>ID Selector</td>
+            <td><code>#academic-highlight</code></td>
+            <td><code>1,0,0</code></td>
+          </tr>
+        </tbody>
+      </table>
+    </section>
+
+    <section class="profile-card inherited-parent">
+      <h2>3. CSS Inheritance Demonstration</h2>
+      <p>
+        This parent section sets <code>color: #1e3a8a</code> and a custom <code>border</code>.
+        Child text elements <strong>inherit</strong> the typography and text color automatically, while
+        box properties like <code>border</code> and <code>padding</code> are <em>not</em> inherited.
+      </p>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <p>CHITKARA UNIVERSITY &bull; CSE CORE &bull; IWT (26CSE0106)</p>
+  </footer>
+</body>
+</html>

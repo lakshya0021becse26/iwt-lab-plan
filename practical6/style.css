@@ -1,0 +1,171 @@
+:root {
+  --bg-main: #FAF9F6;       /* Soft Cream - Main page background */
+  --bg-card: #FFFFFF;       /* Pure White - Cards, tables, forms & containers */
+  --text-primary: #334155;  /* Slate Grey - Headings and main body text */
+  --text-muted: #64748B;    /* Light Slate - Secondary text, captions, and labels */
+  --accent-main: #10B981;   /* Emerald Green - Icons, borders, accents, hover highlights */
+  --accent-dark: #059669;   /* Deep Emerald - Primary buttons and header banners (high contrast with white text) */
+  --accent-warn: #F59E0B;   /* Amber/Gold - Alerts, notices, badges, and secondary highlights */
+  --border-soft: #E2E8F0;   /* Soft Slate - Subtle card, input, and table borders */
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: "Segoe UI", system-ui, sans-serif;
+  background-color: var(--bg-main);
+  color: var(--text-primary);
+  line-height: 1.6;
+}
+
+.portal-header {
+  background: linear-gradient(135deg, #065f46, var(--accent-dark));
+  color: #ffffff;
+  text-align: center;
+  padding: 28px 20px;
+  border-bottom: 3px solid var(--accent-main);
+}
+
+.dept-tag {
+  margin: 0 0 6px;
+  font-size: 0.84rem;
+  color: #fef3c7;
+  font-weight: 600;
+}
+
+.portal-header h1 {
+  margin: 0 0 6px;
+  font-size: 1.8rem;
+}
+
+.sub {
+  margin: 0;
+  color: #ecfdf5;
+  font-size: 0.94rem;
+}
+
+.container {
+  max-width: 760px;
+  margin: 28px auto;
+  padding: 0 20px;
+}
+
+.reg-form {
+  background: var(--bg-card);
+  border: 1px solid var(--border-soft);
+  border-radius: 12px;
+  padding: 28px;
+  box-shadow: 0 6px 18px rgba(51, 65, 85, 0.06);
+}
+
+.reg-form h2 {
+  margin-top: 0;
+  color: var(--accent-dark);
+  border-bottom: 2px solid #d1fae5;
+  padding-bottom: 8px;
+}
+
+.two-col {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+  gap: 16px;
+}
+
+.field-group {
+  margin-bottom: 16px;
+}
+
+label,
+.group-label {
+  display: block;
+  font-weight: 600;
+  margin-bottom: 6px;
+  color: var(--text-primary);
+  font-size: 0.92rem;
+}
+
+input[type="text"],
+input[type="email"],
+input[type="password"],
+select,
+textarea {
+  width: 100%;
+  padding: 10px 12px;
+  border: 1px solid var(--border-soft);
+  border-radius: 8px;
+  font-family: inherit;
+  font-size: 0.94rem;
+  color: var(--text-primary);
+  background-color: var(--bg-card);
+}
+
+input:focus,
+select:focus,
+textarea:focus {
+  outline: none;
+  border-color: var(--accent-main);
+  box-shadow: 0 0 0 3px rgba(16, 185, 129, 0.2);
+}
+
+.inline-options {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 14px;
+  background: var(--bg-main);
+  padding: 10px 14px;
+  border-radius: 8px;
+  border: 1px solid var(--border-soft);
+}
+
+.opt {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  font-weight: 500;
+  margin-bottom: 0;
+  cursor: pointer;
+}
+
+.btn-row {
+  display: flex;
+  gap: 12px;
+  margin-top: 20px;
+}
+
+.btn-submit,
+.btn-reset {
+  padding: 11px 22px;
+  border: none;
+  border-radius: 8px;
+  font-size: 0.95rem;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.btn-submit {
+  background-color: var(--accent-dark);
+  color: #ffffff;
+}
+
+.btn-submit:hover {
+  background-color: var(--accent-main);
+}
+
+.btn-reset {
+  background-color: var(--border-soft);
+  color: var(--text-primary);
+}
+
+.btn-reset:hover {
+  background-color: #cbd5e1;
+}
+
+.footer {
+  text-align: center;
+  padding: 18px;
+  color: var(--text-muted);
+  font-size: 0.86rem;
+}
